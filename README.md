@@ -26,8 +26,8 @@ Airbnb, Vrbo and Booking.com hosts, property managers and boutique hotels who an
 
 ## Try it
 
-Free to start at [guestassistant.app](https://guestassistant.app). Built on the [Phona](https://github.com/diamond-internet/phona) assistant platform.
+Free to start at [guestassistant.app](https://guestassistant.app). Built on the [Phona](https://github.com/diamondinternet/phona) assistant platform.
 
 ---
 
-Made by Diamond Internet in the United Kingdom. See all our apps at [github.com/diamond-internet](https://github.com/diamond-internet).
+Made by Diamond Internet in the United Kingdom. See all our apps at [github.com/diamondinternet](https://github.com/diamondinternet).
